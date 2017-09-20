@@ -1,0 +1,13 @@
+Currently observed courses:
+
+* https://learndroid.e-legion.ru
+* https://www.udemy.com/become-an-android-developer-from-scratch
+* https://www.udacity.com/course/android-basics-nanodegree-by-google--nd803
+    * https://www.udacity.com/course/android-basics-user-interface--ud834
+    * https://www.udacity.com/course/android-basics-user-input--ud836
+    * https://www.udacity.com/course/android-basics-multiscreen-apps--ud839
+    * https://www.udacity.com/course/android-basics-networking--ud843
+    * https://www.udacity.com/course/android-basics-data-storage--ud845
+* https://www.coursera.org/specializations/android-app-development
+* https://www.coursera.org/learn/android-programming
+* https://developer.android.com
