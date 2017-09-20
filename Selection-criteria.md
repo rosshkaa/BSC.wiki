@@ -10,4 +10,4 @@
 
 
 
-https://cyberleninka.ru/article/n/otsenka-kachestva-onlayn-kursov
+Источник: https://cyberleninka.ru/article/n/otsenka-kachestva-onlayn-kursov
