@@ -11,9 +11,17 @@ Currently observed courses:
 * https://www.coursera.org/specializations/android-app-development
 * https://www.coursera.org/learn/android-programming
 * https://developer.android.com
-
+* https://teamtreehouse.com/library/build-a-simple-android-app-with-java
 
 ### [Evaluation table](https://docs.google.com/spreadsheets/d/10pljGIQ2SdcYoLO6nRMlm5PuSqp1MB8pZTslw6fSYoI/edit?usp=sharing)
+
+
+На основании имеющихся критериев, примененных к рассматриваемому списку, наиболее подходящими являются курсы:
+* https://teamtreehouse.com/library/build-a-simple-android-app-with-java
+
+Минусы: курс платный.
+
+* https://www.udacity.com/course/android-basics-nanodegree-by-google--nd803
 
 
 
