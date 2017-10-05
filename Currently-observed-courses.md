@@ -11,6 +11,7 @@ Currently observed courses:
 * https://www.coursera.org/specializations/android-app-development
 * https://www.coursera.org/learn/android-programming
 * https://developer.android.com
+<link rel="alternate" type="application/rss+xml" 
+     title="Evaluation table:" href="https://docs.google.com/spreadsheets/d/10pljGIQ2SdcYoLO6nRMlm5PuSqp1MB8pZTslw6fSYoI/edit?usp=sharing"> 
 
-Evaluation table:
-https://docs.google.com/spreadsheets/d/10pljGIQ2SdcYoLO6nRMlm5PuSqp1MB8pZTslw6fSYoI/edit?usp=sharing
+
